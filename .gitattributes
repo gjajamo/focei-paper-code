@@ -1,0 +1,2 @@
+# The replay verifies the exact bytes of the simulated dataset on every platform.
+benchmarks/friberg_karlsson/data/friberg_karlsson.csv text eol=lf
